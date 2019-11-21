@@ -13,3 +13,7 @@ tf@tf:~/Downloads/ApiGateway-python$ git push origin master
 
 Create Web Apps on Serveral Platforms
 https://docs.microsoft.com/en-us/learn/modules/host-a-web-app-with-azure-app-service/4-exercise-implement-a-web-application?pivots=python
+
+
+Fisher Paykel healthcare
+rXBZ59EMVqBFamp
