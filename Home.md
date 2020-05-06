@@ -11,6 +11,20 @@ tf@tf:~/Downloads/ApiGateway-python$ git remote add orgin git@github.com:figosoa
 
 tf@tf:~/Downloads/ApiGateway-python$ git push origin master
 
+=================== python XML =========================
+PYTHON XML解析-DOM方式
+https://www.jianshu.com/p/158c738e8a27
+
+https://blog.csdn.net/Tcorpion/article/details/75247168
+Python中dom写xml，含属性设置
+
+https://blog.csdn.net/kongsuhongbaby/article/details/84869838
+python3基础：操作xml
+
+https://www.cnblogs.com/wcwnina/p/7222180.html
+Python minidom模块(DOM写入和解析XML)
+
+
 ==================== requests.post  ======================
     rqs_headers = {}
     #headers = {"Content-Type": "application/json"}
