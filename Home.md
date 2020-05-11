@@ -1,17 +1,6 @@
 Welcome to the ApiGateway-python wiki!
 
 
-==================  ascii code =================
-
-https://www.cnblogs.com/by1994/p/11612339.html
-UnicodeEncodeError: 'ascii' codec can't encode characters in position
-import os
-os.environ['NLS_LANG'] = 'SIMPLIFIED CHINESE_CHINA.UTF8'
-
-================  安装pip ===========================
-
-https://www.cnblogs.com/fyly/p/11112169.html
-
 ===================  git  =======================
 
 tf@tf:~/Downloads/ApiGateway-python$ git add .
