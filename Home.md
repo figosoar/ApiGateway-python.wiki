@@ -11,6 +11,14 @@ tf@tf:~/Downloads/ApiGateway-python$ git remote add orgin git@github.com:figosoa
 
 tf@tf:~/Downloads/ApiGateway-python$ git push origin master
 
+====================================================
+No 'Access-Control-Allow-Origin' header is present on the requested resource.
+
+from flask import make_response
+response = make_response(jsonify({'results':json_data}))
+    response.headers['Access-Control-Allow-Origin']='*'
+    return response
+
 =================== python XML =========================
 PYTHON XML解析-DOM方式
 https://www.jianshu.com/p/158c738e8a27
