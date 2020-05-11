@@ -11,15 +11,23 @@ tf@tf:~/Downloads/ApiGateway-python$ git remote add orgin git@github.com:figosoa
 
 tf@tf:~/Downloads/ApiGateway-python$ git push origin master
 
-====================================================
+=============  'Access-Control-Allow-Origin' header =========
 No 'Access-Control-Allow-Origin' header is present on the requested resource.
 
 from flask import make_response
 response = make_response(jsonify({'results':json_data}))
     response.headers['Access-Control-Allow-Origin']='*'
     return response
+================= Python sql语句含中文 Linux环境报错 ============
+
+python3 UnicodeEncodeError错误，cx_oracle模块执行sql报错：UnicodeEncodeError: 'ascii' codec can't encode characters in position
+
+import os
+os.environ['NLS_LANG'] = 'SIMPLIFIED CHINESE_CHINA.UTF8'
+https://www.cnblogs.com/by1994/p/11612339.html
 
 =================== python XML =========================
+
 PYTHON XML解析-DOM方式
 https://www.jianshu.com/p/158c738e8a27
 
