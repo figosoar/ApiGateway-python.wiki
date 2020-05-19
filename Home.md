@@ -81,7 +81,18 @@ Python minidom模块(DOM写入和解析XML)
 ORA-00911：invalid character
 分号；解析错误
 
+insert into tablefortest(a,b)values(1,2) ,(3,4) ,(5,6)
+
+mysql增删改操作时是否需要commit，取决于存储引擎，
+
+如果是不支持事务的引擎，如myisam，则是否commit都没有效的。
+
+如果是支持事务的引擎，如innodb，则得知道你事物支持是否自动提交事务（即commit）
+
+看自己的数据库是否是自动commit，可以使用mysql> show variables like '%autocommit%';来进行查看，如果是OFF即不自动commit，需要手动commit操作（命令行可以直接“commit；“命令），否则是自动commit。
+
 ===============  Create Web Apps on Serveral Platforms =====
+
 https://docs.microsoft.com/en-us/learn/modules/host-a-web-app-with-azure-app-service/4-exercise-implement-a-web-application?pivots=python
 
 ==========================================
