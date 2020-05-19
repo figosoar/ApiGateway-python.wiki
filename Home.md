@@ -57,9 +57,7 @@ Python minidom模块(DOM写入和解析XML)
     print(response.json())
     return response.json()
 
-=============================
-    python模块requests返回值用json（）["h"][key]可以取出下面的value
-
+=========== python模块requests返回值用json（）["h"][key]可以取出下面的value ==================
 
 
     print(packageList)
@@ -78,8 +76,12 @@ Python minidom模块(DOM写入和解析XML)
     print("==============================")
     print(packageList[0]["moduleList"][0]["cellList"][0]['cellCode'])  ////cellCode 是字典名称
 
-===========================
-=====  Create Web Apps on Serveral Platforms =====
+==============  db   ================
+
+ORA-00911：invalid character
+分号；解析错误
+
+===============  Create Web Apps on Serveral Platforms =====
 https://docs.microsoft.com/en-us/learn/modules/host-a-web-app-with-azure-app-service/4-exercise-implement-a-web-application?pivots=python
 
 ==========================================
