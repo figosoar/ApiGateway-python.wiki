@@ -11,6 +11,13 @@ tf@tf:~/Downloads/ApiGateway-python$ git remote add orgin git@github.com:figosoa
 
 tf@tf:~/Downloads/ApiGateway-python$ git push origin master
 
+
+============= Virtualenv ==================
+
+sudo pip install --upgrade virtualenv
+virtualenv -p python3 MYVENV  #到有权限的目录下 我是到家目录下
+source MYVENV/bin/activate
+
 =============  'Access-Control-Allow-Origin' header =========
 No 'Access-Control-Allow-Origin' header is present on the requested resource.
 
@@ -59,6 +66,9 @@ Python minidom模块(DOM写入和解析XML)
 
 =========== python模块requests返回值用json（）["h"][key]可以取出下面的value ==================
 
+for i in packageList:
+    for j in i["moduleList"]
+        for k in j["cellList"]
 
     print(packageList)
     print("--------------------------------------")
